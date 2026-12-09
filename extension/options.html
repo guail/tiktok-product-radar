@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>抓取工具选项</title>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input { width: 400px; padding: 8px; }
+        button { padding: 8px 16px; margin-left: 10px; }
+        #status { margin-top: 10px; color: green; }
+    </style>
+</head>
+<body>
+    <h1>设置</h1>
+    <p>请从您的后台主应用中复制 Token 并粘贴于此。</p>
+    <div>
+        <label for="token">认证 Token:</label>
+        <input type="text" id="tokenInput">
+        <button id="saveBtn">保存</button>
+    </div>
+    <div id="status"></div>
+    <script src="options.js"></script>
+</body>
+</html>
